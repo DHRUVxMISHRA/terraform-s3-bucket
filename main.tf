@@ -14,10 +14,10 @@ provider "aws" {
 
 #create s3 bucket
 resource "aws_s3_bucket" "tf_test_bucket" {
-  bucket = "my-tf-test-baiv-bucket-101"
+  bucket = "my-tf-project-test-bucket"
 
   tags = {
-    Name        = "My bucket"
+    Name        = "My bucket 2.0"
     Environment = "Dev"
   }
 }
